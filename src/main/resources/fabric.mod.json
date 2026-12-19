@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "oldmenu",
+  "version": "${version}",
+  "name": "Old Menu",
+  "description": "Replaces the Donut SMP G menu with the classic button layout. Buttons run server commands.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.oldmenu.OldMenuMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "fabric-api": "*"
+  }
+}
